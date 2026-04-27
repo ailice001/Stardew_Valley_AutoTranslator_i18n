@@ -1,0 +1,1 @@
+dotnet build AutoTranslator.csproj -c Release -v:minimal

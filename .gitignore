@@ -1,0 +1,18 @@
+
+### IntelliJ IDEA ###
+.idea
+.dotnet_home
+*.iws
+*.iml
+*.ipr
+*.DotSettings.user
+
+### VS ###
+/test/TestRunner/obj
+/test/TestRunner/bin
+/bin
+/obj
+/*.sln.DotSettings.use
+project*.md
+profiles/providers.json
+design.7z
